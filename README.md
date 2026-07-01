@@ -9,7 +9,7 @@ I work across the full stack of physical and digital systems: from bare-metal ST
 ## What I'm building
 
 ### 🎨 Animate Arc
-A professional 2D vector animation editor — think After Effects meets a vector tool, but built for the web.
+A professional 2D vector animation editor.
 
 - Multi-clip timeline, graph editor, and hierarchical state machine system
 - Skeletal rigging with FK/IK, freehand drawing, WebGL rendering pipeline
@@ -17,7 +17,7 @@ A professional 2D vector animation editor — think After Effects meets a vector
 - Rust/WASM core for stroke expansion, path constraints, and snapping
 - Driver system for curve-mapped parameter control, Bezier sculpt tools, and Pixelate/blur/glow effects
 
-### 🤖 Robotics Integration Layer (concept)
+### 🤖 Robotics Integration Layer
 A hardware-agnostic middleware layer for industrial robotics — the "OS layer" between robot hardware and AI brains.
 
 - Sim-recorded behavioral baselines as multi-dimensional reference vectors
